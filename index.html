@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Солодка Майстерня</title>
+    <link rel="icon" type="image/svg+xml" href="/js_126_OksanaMartyniuk-hub/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Work+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script type="module" crossorigin src="/js_126_OksanaMartyniuk-hub/index.js"></script>
+    <link rel="modulepreload" crossorigin href="/js_126_OksanaMartyniuk-hub/assets/vendor-BviwcJ9y.js">
+    <link rel="stylesheet" crossorigin href="/js_126_OksanaMartyniuk-hub/assets/vendor-CKERGCl9.css">
+    <link rel="stylesheet" crossorigin href="/js_126_OksanaMartyniuk-hub/assets/index-Bh9yhU0A.css">
+  </head>
+
+  <body>
+    <header class="header">
+  <div class="container header-container">
+    <div class="header-logo-nav">
+      <a
+        href="index.html"
+        class="logo-link"
+        aria-label="Головна сторінка Солодка Майстерня"
+      >
+        <svg width="48" height="31">
+          <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-logo"></use>
+        </svg>
+        <svg width="93" height="31">
+          <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-workshop"></use>
+        </svg>
+      </a>
+      <nav class="header-nav">
+        <ul class="header-nav-list">
+          <li class="header-nav-item">
+            <a href="#cakes" class="header-nav-link">Солодощі</a>
+          </li>
+          <li class="header-nav-item">
+            <a href="#about" class="header-nav-link">Про нас</a>
+          </li>
+          <li class="header-nav-item">
+            <a href="#reviews" class="header-nav-link">Відгуки</a>
+          </li>
+          <li class="header-nav-item">
+            <a href="#faq" class="header-nav-link">Часті запитання</a>
+          </li>
+        </ul>
+        <a class="order-btn" href="#cakes">До покупок</a>
+      </nav>
+    </div>
+
+    <button
+      type="button"
+      class="open-burger-btn"
+      aria-label="Відкрити навігаційне меню"
+    >
+      <svg class="open-burger-btn" width="24" height="24" data-open-menu>
+        <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-menu"></use>
+      </svg>
+
+      <svg
+        class="close-burger-btn hidden"
+        width="24"
+        height="24"
+        data-close-menu
+      >
+        <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-close"></use>
+      </svg>
+    </button>
+  </div>
+</header>
+
+
+    <main>
+      <section class="hero">
+  <div class="hero-content container">
+    <h1 class="hero-title">Ласкаво просимо до Солодкої Майстерні</h1>
+
+    <p class="hero-text">
+      Відкрийте для себе наші неперевершені десерти, приготовані з любов'ю та
+      увагою до деталей. Кожен шматочок — це справжнє свято смаку!
+    </p>
+    <a href="#reviews" class="hero-btn"> Що про нас думають</a>
+  </div>
+</section>
+
+      <section class="popular-products" id="popular">
+  <div class="container">
+    <h2 class="section-title">Наші бестселери</h2>
+
+    <div class="swiper popular-swiper">
+      <div class="swiper-wrapper" id="popularSwiperWrapper"></div>
+    </div>
+
+    <div class="popular-products__controls">
+      <div class="swiper-pagination popular-pagination"></div>
+      <div class="popular-products__nav">
+        <button class="swiper-nav-btn" id="popularPrev" aria-label="Попередній">
+          <svg class="swiper-nav-icon" width="24" height="24">
+            <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-arrow_back"></use>
+          </svg>
+        </button>
+        <button class="swiper-nav-btn" id="popularNext" aria-label="Наступний">
+          <svg class="swiper-nav-icon" width="24" height="24">
+            <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-arrow_forward"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="desserts" id="cakes">
+  <div class="container">
+    <div class="desserts-top">
+      <div class="desserts-heading">
+        <h2 class="desserts-title">Солодощі</h2>
+        <p class="desserts-subtitle">
+          Спробуйте наші смачні десерти, які вас здивують!
+        </p>
+      </div>
+
+      <div class="desserts-select-wrapper">
+        <button
+          class="desserts-select-trigger"
+          type="button"
+          aria-expanded="false"
+          aria-controls="desserts-filter-list"
+        >
+          <span class="desserts-select-value">Всі десерти</span>
+
+          <svg class="desserts-select-icon" width="24" height="24">
+            <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-keyboard_arrow_down"></use>
+          </svg>
+        </button>
+        <div class="desserts-filter-wrapper">
+          <div class="loader is-hidden" data-categories-loader></div>
+          <ul class="desserts-filter" id="desserts-filter-list"></ul>
+        </div>
+      </div>
+    </div>
+    <ul class="desserts-list"></ul>
+    <div class="loader is-hidden" data-list-loader></div>
+    <button class="desserts-load-more" type="button">Завантажити ще</button>
+  </div>
+</section>
+
+      <section class="about-us-section" id="about">
+  <div class="container">
+    <h2 class="about-title">Про нас</h2>
+
+    <p class="about-text">
+      У нашій солодкій майстерні ми створюємо неперевершені солодкі десерти, що
+      приносять радість та задоволення. Наша місія — перетворити кондитерські
+      десерти на подарунок у світі смаку, краси та естетики.
+    </p>
+
+    <div class="about-slider">
+      <button class="slider-btn prev" type="button">
+        <svg class="" width="24" height="24">
+          <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-arrow_back"></use>
+        </svg>
+      </button>
+      <div class="slider-window">
+        <ul class="slider-track">
+          <li class="slide_active">
+            <img
+              srcset="/js_126_OksanaMartyniuk-hub/assets/baking1-DzswcrbY.jpg 1x, /js_126_OksanaMartyniuk-hub/assets/baking-DN4jHjEN.jpg 2x"
+              src="/js_126_OksanaMartyniuk-hub/assets/baking-DN4jHjEN.jpg"
+              alt="Baker filling cream puffs"
+              class="slide-img"
+              width="644"
+              height="478"
+              loading="lazy"
+            />
+          </li>
+          <li class="slide_active">
+            <img
+              srcset="/js_126_OksanaMartyniuk-hub/assets/planning1-BMRfwxB5.jpg 1x, /js_126_OksanaMartyniuk-hub/assets/planning-Bop0F4GN.jpg 2x"
+              src="/js_126_OksanaMartyniuk-hub/assets/planning1-BMRfwxB5.jpg"
+              alt="Chefs reviewing the menu"
+              class="slide-img"
+              width="644"
+              height="478"
+              loading="lazy"
+            />
+          </li>
+          <li class="slide_active">
+            <img
+              srcset="/js_126_OksanaMartyniuk-hub/assets/showcase1-7pgGRiH7.jpg 1x, /js_126_OksanaMartyniuk-hub/assets/showcase-CH9g9lFV.jpg 2x"
+              src="/js_126_OksanaMartyniuk-hub/assets/showcase1-7pgGRiH7.jpg"
+              alt="Bakery display counter"
+              class="slide-img"
+              width="644"
+              height="478"
+              loading="lazy"
+            />
+          </li>
+          <li class="slide_active">
+            <img
+              srcset="/js_126_OksanaMartyniuk-hub/assets/smile1-Bh4uO7MR.jpg 1x, /js_126_OksanaMartyniuk-hub/assets/smile-DTwGLa5Q.jpg 2x"
+              src="/js_126_OksanaMartyniuk-hub/assets/smile1-Bh4uO7MR.jpg"
+              alt="Woman eating cake"
+              class="slide-img"
+              width="644"
+              height="478"
+              loading="lazy"
+            />
+          </li>
+        </ul>
+      </div>
+      <button class="slider-btn next" type="button">
+        <svg class="" width="24" height="24">
+          <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-arrow_forward"></use>
+        </svg>
+      </button>
+    </div>
+
+    <ul class="slider-dots">
+      <li class="dot_active"></li>
+      <li class="dot"></li>
+      <li class="dot"></li>
+      <li class="dot"></li>
+    </ul>
+  </div>
+</section>
+
+      <section class="faq-section" id="faq">
+  <div class="container faq-container">
+    <h2 class="faq-title">Часті питання</h2>
+
+    <ul class="accordion-container faq-list">
+      <li class="ac faq-item">
+        <h3 class="ac-header">
+          <button class="ac-trigger faq-trigger" type="button">
+            1. Які способи оплати ви приймаєте?
+          </button>
+        </h3>
+        <div class="ac-panel">
+          <p class="ac-text faq-answer">
+            Ми приймаємо оплату онлайн банківськими картками Visa та Mastercard,
+            через платіжні системи Apple Pay та Google Pay, а також готівкою
+            кур'єру при отриманні замовлення.
+          </p>
+        </div>
+      </li>
+
+      <li class="ac faq-item">
+        <h3 class="ac-header">
+          <button class="ac-trigger faq-trigger" type="button">
+            2. Чи є у вас доставка?
+          </button>
+        </h3>
+        <div class="ac-panel">
+          <p class="ac-text faq-answer">
+            Так, ми здійснюємо доставку по всьому місту. Вартість та умови
+            доставки залежать від вашого району, деталі можна уточнити при
+            оформленні замовлення.
+          </p>
+        </div>
+      </li>
+
+      <li class="ac faq-item">
+        <h3 class="ac-header">
+          <button class="ac-trigger faq-trigger" type="button">
+            3. Як швидко здійснюється доставка?
+          </button>
+        </h3>
+        <div class="ac-panel">
+          <p class="ac-text faq-answer">
+            Зазвичай доставка займає від 60 до 90 хвилин з моменту підтвердження
+            замовлення. У пікові години час доставки може бути збільшений.
+          </p>
+        </div>
+      </li>
+      <li class="ac faq-item">
+        <h3 class="ac-header">
+          <button class="ac-trigger faq-trigger" type="button">
+            4. Чи можна забрати замовлення самостійно?
+          </button>
+        </h3>
+        <div class="ac-panel">
+          <p class="ac-text faq-answer">
+            Так, ви можете забрати своє замовлення самостійно за адресою
+            [Вказати адресу самовивозу] у робочі години магазину.
+          </p>
+        </div>
+      </li>
+      <li class="ac faq-item">
+        <h3 class="ac-header">
+          <button class="ac-trigger faq-trigger" type="button">
+            5. Чи пропонуєте ви десерти для людей з особливими дієтичними
+            потребами (безглютенові, безлактозні, веганські)?
+          </button>
+        </h3>
+        <div class="ac-panel">
+          <p class="ac-text faq-answer">
+            Ми постійно розширюємо наш асортимент. Наразі у нас є обмежений
+            вибір безглютенових та безлактозних десертів. Будь ласка,
+            перегляньте наш каталог або зв'яжіться з нами для отримання
+            детальної інформації.
+          </p>
+        </div>
+      </li>
+      <li class="ac faq-item">
+        <h3 class="ac-header">
+          <button class="ac-trigger faq-trigger" type="button">
+            6. Як я можу зробити замовлення на індивідуальний торт?
+          </button>
+        </h3>
+        <div class="ac-panel">
+          <p class="ac-text faq-answer">
+            Для замовлення індивідуального торта, будь ласка, зв'яжіться з нашим
+            менеджером за телефоном [Вказати номер телефону] або залиште заявку
+            на сайті. Ми обговоримо всі деталі дизайну, начинки та терміни
+            виконання.
+          </p>
+        </div>
+      </li>
+      <li class="ac faq-item">
+        <h3 class="ac-header">
+          <button class="ac-trigger faq-trigger" type="button">
+            7. Чи можна змінити або скасувати замовлення після його оформлення?
+          </button>
+        </h3>
+        <div class="ac-panel">
+          <p class="ac-text faq-answer">
+            Якщо вам потрібно змінити або скасувати замовлення, будь ласка,
+            негайно зв'яжіться з нами за телефоном. Можливість внесення змін
+            залежить від етапу, на якому знаходиться ваше замовлення.
+          </p>
+        </div>
+      </li>
+      <li class="ac faq-item">
+        <h3 class="ac-header">
+          <button class="ac-trigger faq-trigger" type="button">
+            8. Який термін зберігання ваших десертів?
+          </button>
+        </h3>
+        <div class="ac-panel">
+          <p class="ac-text faq-answer">
+            Термін зберігання десертів залежить від їхнього типу та
+            інгредієнтів. Зазвичай десерти рекомендується вживати протягом 24-72
+            годин. Точна інформація про термін зберігання вказана на упаковці
+            кожного виробу.
+          </p>
+        </div>
+      </li>
+      <li class="ac faq-item">
+        <h3 class="ac-header">
+          <button class="ac-trigger faq-trigger" type="button">
+            9. Чи є у вас програма лояльності або знижки для постійних клієнтів?
+          </button>
+        </h3>
+        <div class="ac-panel">
+          <p class="ac-text faq-answer">
+            Так, ми цінуємо наших постійних клієнтів! Деталі нашої програми
+            лояльності та діючих акцій ви можете знайти на окремій сторінці
+            нашого сайту або уточнити у менеджера.
+          </p>
+        </div>
+      </li>
+      <li class="ac faq-item">
+        <h3 class="ac-header">
+          <button class="ac-trigger faq-trigger" type="button">
+            10. Що робити, якщо у мене є скарга або пропозиція?
+          </button>
+        </h3>
+        <div class="ac-panel">
+          <p class="ac-text faq-answer">
+            Ми завжди раді зворотному зв'язку! Якщо у вас виникли питання,
+            скарги або пропозиції, будь ласка, напишіть нам на електронну пошту
+            [Вказати email] або зателефонуйте. Ваша думка допомагає нам ставати
+            кращими.
+          </p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+      <section class="review" id="reviews">
+  <div class="container review-container">
+    <h2 class="review-title">Відгуки клієнтів</h2>
+    <p class="review-subtitle">Найкращі десерти, які я коли-небудь куштував!</p>
+
+    <div class="review-slider-wrapper">
+      <div class="swiper review-swiper">
+        <ul class="swiper-wrapper review-list"></ul>
+      </div>
+
+      <button class="review-btn prev" type="button">
+        <svg class="icon-arrow" width="24" height="24">
+          <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-arrow"></use>
+        </svg>
+      </button>
+
+      <button class="review-btn next" type="button">
+        <svg class="icon-arrow" width="24" height="24">
+          <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-arrow"></use>
+        </svg>
+      </button>
+    </div>
+
+    <div class="review-controls">
+      <div class="swiper-pagination review-pagination"></div>
+
+      <button class="review-btn prev" type="button">
+        <svg class="icon-arrow" width="24" height="24">
+          <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-arrow"></use>
+        </svg>
+      </button>
+
+      <button class="review-btn next" type="button">
+        <svg class="icon-arrow" width="24" height="24">
+          <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-arrow"></use>
+        </svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    <footer class="footer-inner">
+  <div class="container footer-container">
+    <a class="footer-logo" href="./index.html">
+      <svg width="99" height="63">
+        <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-logo"></use>
+      </svg>
+      <svg width="191" height="64">
+        <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-workshop"></use>
+      </svg>
+    </a>
+
+    <nav class="footer-nav">
+      <ul class="footer-nav-list">
+        <li class="footer-nav-item">
+          <a class="footer-nav-link" href="#cakes">Солодощі</a>
+        </li>
+
+        <li class="footer-nav-item">
+          <a class="footer-nav-link" href="#about">Про нас</a>
+        </li>
+
+        <li class="footer-nav-item">
+          <a class="footer-nav-link" href="#reviews">Відгуки</a>
+        </li>
+
+        <li class="footer-nav-item">
+          <a class="footer-nav-link" href="#faq">Часті питання</a>
+        </li>
+      </ul>
+    </nav>
+
+    <ul class="footer-social-list">
+      <li>
+        <a class="footer-social-link" href="https://www.facebook.com/">
+          <svg class="footer-social-icon" width="32" height="32">
+            <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-Facebook"></use>
+          </svg>
+        </a>
+      </li>
+
+      <li>
+        <a class="footer-social-link" href="https://www.instagram.com/">
+          <svg class="footer-social-icon" width="32" height="32">
+            <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-Instagram"></use>
+          </svg>
+        </a>
+      </li>
+
+      <li>
+        <a class="footer-social-link" href="https://www.youtube.com/">
+          <svg class="footer-social-icon" width="32" height="32">
+            <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-Youtube"></use>
+          </svg>
+        </a>
+      </li>
+    </ul>
+
+    <div class="footer-line"></div>
+
+    <p class="footer-copy">© 2026 Солодка Майстерня. Усі права захищені.</p>
+  </div>
+</footer>
+
+
+    <div
+  class="modal-overlay"
+  id="orderOverlay"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Оформлення замовлення"
+  hidden
+>
+  <div class="modal order-modal" id="orderModal">
+    <button class="modal__close" id="orderClose" aria-label="Закрити">
+      <svg width="24" height="24">
+        <use href="/js_126_OksanaMartyniuk-hub/assets/sprite-Bwk32YKx.svg#icon-close"></use>
+      </svg>
+    </button>
+
+    <h2 class="order-modal__title">Оформлення замовлення</h2>
+
+    <form class="order-form" id="orderForm" novalidate>
+      <div class="form-group">
+        <label class="form-label" for="orderName">Ім'я*</label>
+        <input
+          class="form-input"
+          type="text"
+          id="orderName"
+          name="name"
+          placeholder="Іван Франко"
+          required
+          autocomplete="given-name"
+        />
+        <span class="form-error" id="nameError"></span>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="orderPhone">Телефон*</label>
+        <input
+          class="form-input"
+          type="tel"
+          id="orderPhone"
+          name="phone"
+          placeholder="380961234568"
+          required
+          autocomplete="tel"
+        />
+        <span class="form-error" id="phoneError"></span>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="orderComment">Коментар*</label>
+        <textarea
+          class="form-input form-textarea"
+          id="orderComment"
+          name="comment"
+          placeholder="Зателефонуйте, будь-ласка, для уточнення деталей."
+          required
+        ></textarea>
+        <span class="form-error" id="commentError"></span>
+      </div>
+
+      <div class="form-submit-wrap">
+        <button type="submit" class="btn btn-accent form-submit">
+          Надіслати заявку
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+
+    <div class="details-modal-overlay" role="dialog" aria-modal="true">
+  <div class="container">
+    <div class="details-modal"></div>
+  </div>
+</div>
+
+    <div class="mobile-menu">
+  <div class="container">
+    <nav class="mobile-nav">
+      <ul class="mobile-nav-list">
+        <li class="mobile-nav-item">
+          <a href="#cakes" class="mobile-nav-link">Солодощі</a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="#about" class="mobile-nav-link">Про нас</a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="#reviews" class="mobile-nav-link">Відгуки</a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="#faq" class="mobile-nav-link">Часті запитання</a>
+        </li>
+      </ul>
+      <a class="mobile-order-btn" href="#cakes">До покупок</a>
+    </nav>
+  </div>
+</div>
+
+
+  </body>
+</html>
